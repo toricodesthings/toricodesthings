@@ -18,6 +18,18 @@ i build stuff and yell at computers.
       </div>
       <a href="https://dashboard.cadenceapp.cloud"><strong>Cadence</strong></a>
     </td>
+    <td align="center" width="50%">
+      <div style="height:140px; display:flex; align-items:center; justify-content:center;">
+        <img src="https://loudornot.themixlog.app/favicon.ico" style="height:64px;" />
+      </div>
+      <a href="https://loudornot.themixlog.app"><strong>Mixlog</strong></a>
+    </td>
+        <td align="center" width="50%">
+      <div style="height:140px; display:flex; align-items:center; justify-content:center;">
+        <img src="https://raw.githubusercontent.com/toricodesthings/Wisp/686c8818e8d6c864f7fdf142c5ed61dcf692231e/apps/landing/public/logo.svg" style="height:64px;" />
+      </div>
+      <a href="https://github.com/toricodesthings/Wisp"><strong>Wisp</strong></a>
+    </td>
   </tr>
 </table>
 

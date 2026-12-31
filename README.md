@@ -35,9 +35,9 @@ i build stuff and yell at computers.
       <sub>The cute dynamic island</sub>
     </td>
     <td align="center" width="25%" valign="top">
-      <img src="accounts.mistwood.link/favicon.svg" width="64" height="64" alt="Wisp logo" />
+      <img src="https://accounts.mistwood.link/favicon.svg" width="64" height="64" alt="Wisp logo" />
       <br />
-      <a href="https://github.com/toricodesthings/Wisp"><strong>Mistwood</strong></a>
+      <a href="https://accounts.mistwood.link"><strong>Mistwood</strong></a>
       <br />
       <sub>Account and oAuth Portal</sub>
     </td>

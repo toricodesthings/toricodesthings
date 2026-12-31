@@ -14,9 +14,9 @@ i build stuff and yell at computers.
       <sub>Automatic Manim video generator</sub>
     </td>
     <td align="center" width="25%" valign="top">
-      <img src="https://dashboard.cadenceapp.cloud/favicon.ico" width="64" height="64" alt="Cadence logo" />
+      <img src="https://cadenceapp.cloud/favicon.svg" width="64" height="64" alt="Cadence logo" />
       <br />
-      <a href="https://dashboard.cadenceapp.cloud"><strong>Cadence</strong></a>
+      <a href="https://cadenceapp.cloud"><strong>Cadence</strong></a>
       <br />
       <sub>Collaborative feature-rich AI Calendar</sub>
     </td>
@@ -33,6 +33,13 @@ i build stuff and yell at computers.
       <a href="https://github.com/toricodesthings/Wisp"><strong>Wisp</strong></a>
       <br />
       <sub>The cute dynamic island</sub>
+    </td>
+    <td align="center" width="25%" valign="top">
+      <img src="accounts.mistwood.link/favicon.svg" width="64" height="64" alt="Wisp logo" />
+      <br />
+      <a href="https://github.com/toricodesthings/Wisp"><strong>Mistwood</strong></a>
+      <br />
+      <sub>Account and oAuth Portal</sub>
     </td>
   </tr>
 </table>

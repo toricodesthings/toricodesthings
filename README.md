@@ -6,35 +6,35 @@ i build stuff and yell at computers.
 
 <table width="100%">
   <tr>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="20%" valign="top">
       <img src="https://nullset.app/favicon.ico" width="64" height="64" alt="Nullset logo" />
       <br />
       <a href="https://nullset.app"><strong>Nullset</strong></a>
       <br />
       <sub>Automatic Manim video generator</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="20%" valign="top">
       <img src="https://cadenceapp.cloud/favicon.svg" width="64" height="64" alt="Cadence logo" />
       <br />
       <a href="https://cadenceapp.cloud"><strong>Cadence</strong></a>
       <br />
       <sub>Collaborative feature-rich AI Calendar</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="20%" valign="top">
       <img src="https://loudornot.themixlog.app/favicon.ico" width="64" height="64" alt="Mixlog logo" />
       <br />
       <a href="https://loudornot.themixlog.app"><strong>Mixlog</strong></a>
       <br />
       <sub>Github but for music</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="20%" valign="top">
       <img src="https://raw.githubusercontent.com/toricodesthings/Wisp/686c8818e8d6c864f7fdf142c5ed61dcf692231e/apps/landing/public/logo.svg" width="64" height="64" alt="Wisp logo" />
       <br />
       <a href="https://github.com/toricodesthings/Wisp"><strong>Wisp</strong></a>
       <br />
       <sub>The cute dynamic island</sub>
     </td>
-    <td align="center" width="25%" valign="top">
+    <td align="center" width="20%" valign="top">
       <img src="https://accounts.mistwood.link/favicon.svg" width="64" height="64" alt="Wisp logo" />
       <br />
       <a href="https://accounts.mistwood.link"><strong>Mistwood</strong></a>

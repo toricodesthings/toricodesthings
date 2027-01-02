@@ -21,7 +21,7 @@ i build stuff and yell at computers.
       <sub>Collaborative feature-rich AI Calendar</sub>
     </td>
     <td align="center" width="20%" valign="top">
-      <img src="https://loudornot.themixlog.app/favicon.ico" width="64" height="64" alt="Mixlog logo" />
+      <img src="https://loudornot.themixlog.app/favicon.svg" width="64" height="64" alt="Mixlog logo" />
       <br />
       <a href="https://loudornot.themixlog.app"><strong>Mixlog</strong></a>
       <br />
